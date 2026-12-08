@@ -1,68 +1,58 @@
 ==========================================
 1. Command: ls -la ~
 ==========================================
-total 22881
-drwxr-xr-x 1 Admin 197121        0 Dec  8 18:39 .
-drwxr-xr-x 1 Admin 197121        0 Sep  6 15:59 ..
-drwxr-xr-x 1 Admin 197121        0 Sep  6 20:36 .copilot
-drwxr-xr-x 1 Admin 197121        0 Dec  8 18:12 .gemini
-drwxr-xr-x 1 Admin 197121        0 Sep  6 20:37 .idlerc
-drwxr-xr-x 1 Admin 197121        0 Sep 17 09:31 .ipython
-drwxr-xr-x 1 Admin 197121        0 Sep  6 20:36 .vscode
-drwxr-xr-x 1 Admin 197121        0 Sep 19 21:33 .vscode-dictation
-drwxr-xr-x 1 Admin 197121        0 Sep  6 20:35 .vscode-shared
--rw-r--r-- 1 Admin 197121     6579 Oct  2 18:14 -1.14-windows.xml
-drwxr-xr-x 1 Admin 197121        0 Sep  7 05:54 AppData
-lrwxrwxrwx 1 Admin 197121       30 Sep  7 05:54 Application Data -> /c/Users/Admin/AppData/Roaming
-drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Contacts
-lrwxrwxrwx 1 Admin 197121       58 Sep  7 05:54 Cookies -> /c/Users/Admin/AppData/Local/Microsoft/Windows/INetCookies
-drwxr-xr-x 1 Admin 197121        0 Sep 15 10:30 Desktop
-drwxr-xr-x 1 Admin 197121        0 Dec  8 18:39 DeveloperPortfolio_Backups
-drwxr-xr-x 1 Admin 197121        0 Sep 15 10:30 Documents
-drwxr-xr-x 1 Admin 197121        0 Dec  8 18:33 Downloads
-drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Favorites
-drwxr-xr-x 1 Admin 197121        0 Oct  4 10:50 gesture_laser
-drwxr-xr-x 1 Admin 197121        0 Oct  3 15:13 hill_climb_gesture
-drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Links
-lrwxrwxrwx 1 Admin 197121       28 Sep  7 05:54 Local Settings -> /c/Users/Admin/AppData/Local
-drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Music
-lrwxrwxrwx 1 Admin 197121       24 Sep  7 05:54 My Documents -> /c/Users/Admin/Documents
-lrwxrwxrwx 1 Admin 197121       66 Sep  7 05:54 NetHood -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Network Shortcuts
--rw-r--r-- 1 Admin 197121 15990784 Dec  8 02:00 NTUSER.DAT
--rw-r--r-- 1 Admin 197121  4033536 Sep  7 05:54 ntuser.dat.LOG1
--rw-r--r-- 1 Admin 197121  2097152 Sep  7 05:54 ntuser.dat.LOG2
--rw-r--r-- 1 Admin 197121    73728 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TM.blf
--rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TM.blf.cnpf
--rw-r--r-- 1 Admin 197121   561152 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000001.regtrans-ms
--rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000001.regtrans-ms.cnpf
--rw-r--r-- 1 Admin 197121   561152 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000002.regtrans-ms
--rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000002.regtrans-ms.cnpf
--rw-r--r-- 1 Admin 197121       20 Sep  7 05:54 ntuser.ini
-drwxr-xr-x 1 Admin 197121        0 Dec  8 17:22 OneDrive
-lrwxrwxrwx 1 Admin 197121       66 Sep  7 05:54 PrintHood -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
-lrwxrwxrwx 1 Admin 197121       55 Sep  7 05:54 Recent -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Recent
-drwxr-xr-x 1 Admin 197121        0 Oct 11 20:37 Saved Games
-drwxr-xr-x 1 Admin 197121        0 Sep  6 15:59 Searches
-lrwxrwxrwx 1 Admin 197121       55 Sep  7 05:54 SendTo -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/SendTo
-lrwxrwxrwx 1 Admin 197121       59 Sep  7 05:54 Start Menu -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Start Menu
-lrwxrwxrwx 1 Admin 197121       58 Sep  7 05:54 Templates -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Templates
-drwxr-xr-x 1 Admin 197121        0 Nov 17 10:57 Videos
+total 32
+drwxr-x--- 5 yash yash 4096 Dec  8 13:34 .
+drwxr-xr-x 3 root root 4096 Dec  8 13:30 ..
+-rw-r--r-- 1 yash yash  220 Dec  8 13:30 .bash_logout
+-rw-r--r-- 1 yash yash 3771 Dec  8 13:30 .bashrc
+drwxr-x--- 4 yash yash 4096 Dec  8 13:31 .cache
+drwxr-x--- 3 yash yash 4096 Dec  8 13:31 .config
+-rw-rw-r-- 1 yash yash    0 Dec  8 13:31 .motd_shown
+-rw-r--r-- 1 yash yash  807 Dec  8 13:30 .profile
+drwxr-xr-x 2 yash yash 4096 Dec  8 13:34 DeveloperPortfolio_Backups
 
 ==========================================
 2. Command: ps aux | head -10
 ==========================================
-      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-      586     567     567      27988  ?         197609 18:42:18 /usr/bin/ps
-      567       1     567      10944  ?         197609 18:42:18 /usr/bin/bash
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.2  24520 15788 ?        Ss   13:28   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  13:28   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   13:28   0:00 init-watcher
+root           7  0.0  0.0   3852  2452 hvc0     Sl+  13:28   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          57  0.0  0.2  50460 16868 ?        S<s  13:28   0:00 /usr/lib/systemd/systemd-journald
+systemd+      94  0.0  0.1  22416 14512 ?        Ss   13:28   0:00 /usr/lib/systemd/systemd-resolved
+root         104  0.0  0.1  34896 12216 ?        Ss   13:28   0:00 /usr/lib/systemd/systemd-udevd
+root         175  0.0  0.0   2888  2008 ?        Ss   13:28   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         179  0.0  0.0   4472  3168 ?        Ss   13:28   0:00 /usr/sbin/cron -f -P
 
 ==========================================
 3. Command: df -h
 ==========================================
-Filesystem            Size  Used Avail Use% Mounted on
-C:/Program Files/Git  448G  156G  292G  35% /
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         448G  158G  291G  36% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            3.7G   32K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  3.4M  3.7G   1% /init
+none            3.7G  568K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  104K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  104K  3.7G   1% /mnt/wslg/doc
+tmpfs           3.7G     0  3.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           757M   12K  757M   1% /run/user/1000
+C:\             448G  158G  291G  36% /mnt/c
 
 ==========================================
 4. Command: free -h
 ==========================================
-/usr/bin/bash: line 1: free: command not found
-Note: free is not available in Git Bash; install Ubuntu in WSL (wsl --install Ubuntu) to capture native free -h output.
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       572Mi       6.7Gi       4.2Mi       293Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi

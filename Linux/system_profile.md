@@ -9,23 +9,21 @@
 
 ## 1. System Hardware & OS Specification
 
-> **Environment Note:** These specifications were gathered using Git Bash (`/proc/cpuinfo`, `/proc/meminfo`, `df -h`, `uname -a`) on this Windows host because WSL currently has no Linux distribution installed (`wsl --install Ubuntu` will provide native `lscpu`, `free -h`, and `lsblk`). Nothing below is fabricated—update the Linux-specific fields after running `lscpu`, `free -h`, and `lsblk` inside WSL Ubuntu.
+The specifications below were gathered directly from **Ubuntu 26.04.1 LTS (WSL2)** using `lscpu`, `free -h`, `lsblk`, and `uname -a`.
 
-| Component | Specification | Source Command |
-| :--- | :--- | :--- |
-| **CPU Model & Cores** | `AMD Ryzen 7 260 w/ Radeon 780M Graphics` (`16` logical CPUs) | `/proc/cpuinfo` & `nproc` *(run `lscpu` in WSL Ubuntu for full topology)* |
-| **Total & Available RAM** | `15.26 GiB` Total (~`4.35 GiB` free observed at capture; see `sysinfo_output.txt`) | `/proc/meminfo` *(run `free -h` in WSL Ubuntu)* |
-| **Primary Storage Size & Type** | `448G` primary filesystem (`156G` used, `292G` available on `/`) | `df -h` *(run `lsblk` in WSL Ubuntu for disk media type)* |
-| **Operating System & Kernel Version** | `MINGW64_NT-10.0-26300 LAPTOP-JF759H3G 3.6.12-d25c02bd.x86_64 2026-11-13 15:51 UTC x86_64 Msys` | `uname -a` *(re-run inside WSL Ubuntu for Linux kernel string)* |
+| Component | Specification |
+| :--- | :--- |
+| **CPU Model & Cores** | `AMD Ryzen 7 260 w/ Radeon 780M Graphics` — **16 logical CPUs** (`8` cores per socket × `2` threads per core, `1` socket, `x86_64`) |
+| **Total & Available RAM** | **Total:** `7.4Gi` &bull; **Used:** `569Mi` &bull; **Free:** `6.7Gi` &bull; **Available:** `6.8Gi` *(Swap: `2.0Gi`, WSL2 Linux VM allocation)* |
+| **Primary Storage Size & Type** | **Primary root disk (`sdd`):** `1T` (`Virtual Disk`, `type: disk`, `ROTA=1`, mounted on `/` and `/mnt/wslg/distro`; `1007G` formatted ext4 via `df -h`, `955G` available) |
+| **Operating System & Kernel Version** | **OS:** `Ubuntu 26.04.1 LTS` &bull; **Kernel:** `Linux LAPTOP-JF759H3G 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux` |
 
-### Quick Command to Gather System Details on Linux / WSL
-
-Run the following block in a Linux or WSL terminal inside the `DeveloperPortfolio` directory:
+### Commands Used to Gather System Details
 
 ```bash
 lscpu
 free -h
-lsblk
+lsblk -d -o NAME,SIZE,ROTA,TYPE,MODEL
 uname -a
 ```
 
