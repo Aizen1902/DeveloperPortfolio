@@ -66,7 +66,9 @@ DeveloperPortfolio/
 │
 ├── Screenshots/
 │   ├── portfolio_desktop.png   # Desktop view of index.html
-│   └── portfolio_mobile.png    # Mobile responsive view of index.html
+│   ├── portfolio_mobile.png    # Mobile responsive view of index.html
+│   ├── github_profile.png      # GitHub profile (@Aizen1902)
+│   └── linkedin_profile.png    # LinkedIn profile (Yash Sharma)
 │
 ├── .gitignore                  # Ignores Python cache, .env, .DS_Store, archives/logs
 ├── README.md                   # Project documentation
@@ -127,6 +129,12 @@ Live JSON payloads were fetched with `curl`:
 ### Portfolio Website — Mobile View
 ![Portfolio Website Mobile View](Screenshots/portfolio_mobile.png)
 
+### GitHub Profile (`Aizen1902`)
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile (`Yash Sharma`)
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
 > **Note on Additional Screenshots:** Capture the following screenshots in your interactive terminal and browser once you finish setting up `jq` and pushing to GitHub:
 > 1. `Screenshots/linux_commands.png` — Ubuntu WSL terminal showing `lscpu`, `free -h`, `lsblk`, `uname -a`, and `Linux/commands_output.txt`
 > 2. `Screenshots/shell_scripts.png` — Ubuntu WSL terminal showing `./ShellScripts/sysinfo.sh` and `./ShellScripts/backup.sh`
@@ -137,7 +145,7 @@ Live JSON payloads were fetched with `curl`:
 
 ## GitHub Setup & Conventional Commits
 
-The local repository is initialized with 9 Conventional Commits distributed across Q1–Q4. To push to your public GitHub repository **`DeveloperPortfolio`**:
+The local repository is initialized with Conventional Commits distributed across Q1–Q4. To push to your public GitHub repository **`DeveloperPortfolio`**:
 
 ```bash
 git remote add origin https://github.com/Aizen1902/DeveloperPortfolio.git
