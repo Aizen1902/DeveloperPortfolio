@@ -1,0 +1,22 @@
+============================================================
+               SYSTEM INFORMATION REPORT
+============================================================
+Author      : Yash Sharma
+Roll Number : 2601730495
+Date & Time : Tue, Dec  8, 2026  6:42:18 PM
+Hostname    : LAPTOP-JF759H3G
+------------------------------------------------------------
+CPU Model   : AMD Ryzen 7 260 w/ Radeon 780M Graphics        
+CPU Cores   : 16
+------------------------------------------------------------
+Total RAM   : 15.26 GiB
+Used RAM    : 10.97 GiB
+Avail RAM   : 4.29 GiB
+------------------------------------------------------------
+Top 3 Processes by CPU Usage:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      574     567     567      22276  ?         197609 18:42:18 /usr/bin/bash
+      583     574     567      25876  ?         197609 18:42:18 /usr/bin/ps
+      575     567     567      28288  ?         197609 18:42:18 /usr/bin/tee
+============================================================
+Report generated successfully.
