@@ -3,20 +3,20 @@
 ============================================================
 Author      : Yash Sharma
 Roll Number : 2601730495
-Date & Time : Tue, Dec  8, 2026  6:42:18 PM
+Date & Time : Tue Dec  8 13:34:00 UTC 2026
 Hostname    : LAPTOP-JF759H3G
 ------------------------------------------------------------
-CPU Model   : AMD Ryzen 7 260 w/ Radeon 780M Graphics        
+CPU Model   : AMD Ryzen 7 260 w/ Radeon 780M Graphics
 CPU Cores   : 16
 ------------------------------------------------------------
-Total RAM   : 15.26 GiB
-Used RAM    : 10.97 GiB
-Avail RAM   : 4.29 GiB
+Total RAM   : 7.4Gi
+Used RAM    : 576Mi
+Avail RAM   : 6.8Gi
 ------------------------------------------------------------
 Top 3 Processes by CPU Usage:
-      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-      574     567     567      22276  ?         197609 18:42:18 /usr/bin/bash
-      583     574     567      25876  ?         197609 18:42:18 /usr/bin/ps
-      575     567     567      28288  ?         197609 18:42:18 /usr/bin/tee
+    PID COMMAND         %CPU %MEM
+    914 bash             7.6  0.0
+      1 systemd          0.2  0.2
+    104 systemd-udevd    0.0  0.1
 ============================================================
 Report generated successfully.
