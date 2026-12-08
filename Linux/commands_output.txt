@@ -1,0 +1,68 @@
+==========================================
+1. Command: ls -la ~
+==========================================
+total 22881
+drwxr-xr-x 1 Admin 197121        0 Dec  8 18:39 .
+drwxr-xr-x 1 Admin 197121        0 Sep  6 15:59 ..
+drwxr-xr-x 1 Admin 197121        0 Sep  6 20:36 .copilot
+drwxr-xr-x 1 Admin 197121        0 Dec  8 18:12 .gemini
+drwxr-xr-x 1 Admin 197121        0 Sep  6 20:37 .idlerc
+drwxr-xr-x 1 Admin 197121        0 Sep 17 09:31 .ipython
+drwxr-xr-x 1 Admin 197121        0 Sep  6 20:36 .vscode
+drwxr-xr-x 1 Admin 197121        0 Sep 19 21:33 .vscode-dictation
+drwxr-xr-x 1 Admin 197121        0 Sep  6 20:35 .vscode-shared
+-rw-r--r-- 1 Admin 197121     6579 Oct  2 18:14 -1.14-windows.xml
+drwxr-xr-x 1 Admin 197121        0 Sep  7 05:54 AppData
+lrwxrwxrwx 1 Admin 197121       30 Sep  7 05:54 Application Data -> /c/Users/Admin/AppData/Roaming
+drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Contacts
+lrwxrwxrwx 1 Admin 197121       58 Sep  7 05:54 Cookies -> /c/Users/Admin/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 Admin 197121        0 Sep 15 10:30 Desktop
+drwxr-xr-x 1 Admin 197121        0 Dec  8 18:39 DeveloperPortfolio_Backups
+drwxr-xr-x 1 Admin 197121        0 Sep 15 10:30 Documents
+drwxr-xr-x 1 Admin 197121        0 Dec  8 18:33 Downloads
+drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Favorites
+drwxr-xr-x 1 Admin 197121        0 Oct  4 10:50 gesture_laser
+drwxr-xr-x 1 Admin 197121        0 Oct  3 15:13 hill_climb_gesture
+drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Links
+lrwxrwxrwx 1 Admin 197121       28 Sep  7 05:54 Local Settings -> /c/Users/Admin/AppData/Local
+drwxr-xr-x 1 Admin 197121        0 Sep  7 05:55 Music
+lrwxrwxrwx 1 Admin 197121       24 Sep  7 05:54 My Documents -> /c/Users/Admin/Documents
+lrwxrwxrwx 1 Admin 197121       66 Sep  7 05:54 NetHood -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+-rw-r--r-- 1 Admin 197121 15990784 Dec  8 02:00 NTUSER.DAT
+-rw-r--r-- 1 Admin 197121  4033536 Sep  7 05:54 ntuser.dat.LOG1
+-rw-r--r-- 1 Admin 197121  2097152 Sep  7 05:54 ntuser.dat.LOG2
+-rw-r--r-- 1 Admin 197121    73728 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TM.blf
+-rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TM.blf.cnpf
+-rw-r--r-- 1 Admin 197121   561152 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Admin 197121   561152 Sep 30 19:34 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Admin 197121     4096 Dec  8 02:00 NTUSER.DAT{4131183e-59fa-11f1-9b20-145a412560cc}.TMContainer00000000000000000002.regtrans-ms.cnpf
+-rw-r--r-- 1 Admin 197121       20 Sep  7 05:54 ntuser.ini
+drwxr-xr-x 1 Admin 197121        0 Dec  8 17:22 OneDrive
+lrwxrwxrwx 1 Admin 197121       66 Sep  7 05:54 PrintHood -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+lrwxrwxrwx 1 Admin 197121       55 Sep  7 05:54 Recent -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 Admin 197121        0 Oct 11 20:37 Saved Games
+drwxr-xr-x 1 Admin 197121        0 Sep  6 15:59 Searches
+lrwxrwxrwx 1 Admin 197121       55 Sep  7 05:54 SendTo -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 Admin 197121       59 Sep  7 05:54 Start Menu -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 Admin 197121       58 Sep  7 05:54 Templates -> /c/Users/Admin/AppData/Roaming/Microsoft/Windows/Templates
+drwxr-xr-x 1 Admin 197121        0 Nov 17 10:57 Videos
+
+==========================================
+2. Command: ps aux | head -10
+==========================================
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      586     567     567      27988  ?         197609 18:42:18 /usr/bin/ps
+      567       1     567      10944  ?         197609 18:42:18 /usr/bin/bash
+
+==========================================
+3. Command: df -h
+==========================================
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  448G  156G  292G  35% /
+
+==========================================
+4. Command: free -h
+==========================================
+/usr/bin/bash: line 1: free: command not found
+Note: free is not available in Git Bash; install Ubuntu in WSL (wsl --install Ubuntu) to capture native free -h output.
