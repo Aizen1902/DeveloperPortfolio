@@ -78,11 +78,11 @@ DeveloperPortfolio/
 ## Capstone Breakdown (Q1 – Q4)
 
 ### Question 1 — Linux Commands & System Documentation (`Linux/`)
-- **`Linux/system_profile.md`:** Provides a Markdown specification table (`Component` | `Specification`) populated with real observed values (`AMD Ryzen 7 260 w/ Radeon 780M Graphics`, 16 logical CPUs, `15.26 GiB` RAM, `448G` primary filesystem, `uname -a`) and notes for running native `lscpu`, `free -h`, and `lsblk` inside WSL Ubuntu, along with complete step-by-step **Binary Number Representation**:
+- **`Linux/system_profile.md`:** Provides a Markdown specification table (`Component` | `Specification`) populated with real outputs from **Ubuntu 26.04.1 LTS (WSL2)** (`lscpu`, `free -h`, `lsblk`, `uname -a`), along with complete step-by-step **Binary Number Representation**:
   - Decimal `75` converted to `1001011₂` via division-by-2 steps.
   - Binary `110101₂` converted to `53₁₀` via positional weights.
   - Explanation of why computers rely on binary (two-state transistors, noise immunity, Boolean logic).
-- **`Linux/commands_output.txt`:** Real output capture from `ls -la ~`, `ps aux | head -10`, and `df -h` (plus note for `free -h` once a WSL Linux distro is installed).
+- **`Linux/commands_output.txt`:** Real output capture from `ls -la ~`, `ps aux | head -10`, `df -h`, and `free -h` inside Ubuntu 26.04.1 LTS (WSL2).
 
 ### Question 2 — Bash Shell Scripting (`ShellScripts/`)
 - **`ShellScripts/sysinfo.sh`:** Executable Bash script (`chmod +x`) that prints author metadata, current date/time, CPU model and core count, total/used/available RAM (using `free -h` with `/proc/meminfo` fallback), top processes, and `"Report generated successfully."` Actual output is saved in `ShellScripts/sysinfo_output.txt`.
@@ -127,10 +127,10 @@ Live JSON payloads were fetched with `curl`:
 ### Portfolio Website — Mobile View
 ![Portfolio Website Mobile View](Screenshots/portfolio_mobile.png)
 
-> **Note on Additional Screenshots:** Because WSL currently has no Linux distribution installed and `DeveloperPortfolio` has not yet been pushed to GitHub, capture the following screenshots manually after installing Ubuntu in WSL (`wsl --install Ubuntu`) and pushing to GitHub:
-> 1. `Screenshots/linux_commands.png` — WSL Ubuntu terminal running `lscpu`, `free -h`, `lsblk`, `uname -a`, and `Linux/commands_output.txt`
-> 2. `Screenshots/shell_scripts.png` — Terminal running `./ShellScripts/sysinfo.sh` and `./ShellScripts/backup.sh`
-> 3. `Screenshots/api_jq.png` — Terminal running `curl` and `jq` on `API/github_profile.json`
+> **Note on Additional Screenshots:** Capture the following screenshots in your interactive terminal and browser once you finish setting up `jq` and pushing to GitHub:
+> 1. `Screenshots/linux_commands.png` — Ubuntu WSL terminal showing `lscpu`, `free -h`, `lsblk`, `uname -a`, and `Linux/commands_output.txt`
+> 2. `Screenshots/shell_scripts.png` — Ubuntu WSL terminal showing `./ShellScripts/sysinfo.sh` and `./ShellScripts/backup.sh`
+> 3. `Screenshots/api_jq.png` — Terminal running `curl` and `jq` (`sudo apt install -y jq`) on `API/github_profile.json`
 > 4. `Screenshots/github_repo.png` — Public `DeveloperPortfolio` repository & GitHub Pages live URL
 
 ---
